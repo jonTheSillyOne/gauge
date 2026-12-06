@@ -419,7 +419,8 @@ cUp = True
 
 while (True):
     screen.set_alpha(128)
-    screen.fill(BLACK)
+    screen.fill(WHITE)
+    #black
 
     outerGauges()
 
